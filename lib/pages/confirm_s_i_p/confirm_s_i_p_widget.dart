@@ -743,6 +743,13 @@ class _ConfirmSIPWidgetState extends State<ConfirmSIPWidget> {
                                       ParamType.JSON,
                                     ),
                                   }.withoutNulls,
+                                  extra: <String, dynamic>{
+                                    kTransitionInfoKey: TransitionInfo(
+                                      hasTransition: true,
+                                      transitionType: PageTransitionType.fade,
+                                      duration: Duration(milliseconds: 300),
+                                    ),
+                                  },
                                 );
                               } else {
                                 ScaffoldMessenger.of(context).showSnackBar(

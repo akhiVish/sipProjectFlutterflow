@@ -381,6 +381,18 @@ class _HomePageWidgetState extends State<HomePageWidget> {
                                                           ParamType.JSON,
                                                         ),
                                                       }.withoutNulls,
+                                                      extra: <String, dynamic>{
+                                                        kTransitionInfoKey:
+                                                            TransitionInfo(
+                                                          hasTransition: true,
+                                                          transitionType:
+                                                              PageTransitionType
+                                                                  .fade,
+                                                          duration: Duration(
+                                                              milliseconds:
+                                                                  300),
+                                                        ),
+                                                      },
                                                     );
                                                   },
                                                 ),

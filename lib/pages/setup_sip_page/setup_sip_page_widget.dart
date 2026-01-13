@@ -800,6 +800,13 @@ class _SetupSipPageWidgetState extends State<SetupSipPageWidget>
                                       ParamType.JSON,
                                     ),
                                   }.withoutNulls,
+                                  extra: <String, dynamic>{
+                                    kTransitionInfoKey: TransitionInfo(
+                                      hasTransition: true,
+                                      transitionType: PageTransitionType.fade,
+                                      duration: Duration(milliseconds: 300),
+                                    ),
+                                  },
                                 );
                               },
                               text: 'Countinue',
